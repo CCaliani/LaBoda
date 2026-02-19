@@ -1,0 +1,216 @@
+---
+import Layout from "../layouts/Layout.astro";
+import anillo from "../assets/anillo-de-bodas.svg";
+import autobus from "../assets/autobus.svg";
+import fiesta from "../assets/copa-de-champan.svg";
+import hotel from "../assets/hotel.svg";
+import vestimenta from "../assets/vestimenta.svg";
+---
+
+<section class="rules">
+    <h1 class="tittle">Detalles del evento</h1>
+    <div class="container">
+<div class="rules-content">
+    <div class="rules-item">
+        <div id="rules-icon"><img src={anillo.src} alt="Anillo" width="90px" height="90px"/></div>
+        <h4>Dónde será</h4>
+        <p><a href="https://maps.app.goo.gl/6UE22tTAB54p2qHW7">Convento de la Luz, s/n, 21820 Lucena del Puerto, Huelva, España</a></p>
+    </div>
+</div>
+
+<div class="rules-content">
+    <div class="rules-item">
+        <div id="rules-icon"><img src={autobus.src} alt="Autobús" width="100px" height="100px"/></div>
+        <h4>Transporte</h4>
+        <p>Ida: 10:30</p>
+        <p>Vuelta: 23:30</p>
+    </div>
+</div>
+
+<div class="rules-content">
+    <div class="rules-item">
+        <div id="rules-icon"><img src={fiesta.src} alt="Fiesta" width="90px" height="90px"/></div>
+        <h4>Fiesta</h4>
+        <p>Fiesta con barra libre durante 4 horas.</p>
+    </div>
+</div>
+
+<div class="rules-content">
+    <div class="rules-item">
+        <div id="rules-icon"><img src={vestimenta.src} alt="Vestimenta" width="110px" height="110px"/></div>
+        <h4>Dress Code</h4>
+        <p>Esta es una boda elegante, nada de botas de fútbol.</p>
+    </div>
+</div>
+
+<div class="rules-content">
+    <div class="rules-item">
+        <div id="rules-icon"><img src={hotel.src} alt="Hotel" width="80px" height="80px"/></div>
+        <h4>Dónde dormir</h4>
+        <p>Hotel cercano: <a href="https://www.booking.com/hotel/es/convento-de-la-luz.html">Convento de la Luz</a></p>
+    </div>
+</div>
+
+<div class="rules-content">
+    <div class="rules-item">
+        <div id="rules-icon"><img src={anillo.src} alt="Anillo" width="90px" height="90px"/></div>
+        <h4>No sé</h4>
+        <p></p>
+    </div>
+</div>
+</section>
+
+
+<style>
+.rules {
+    padding: 4rem 1rem;
+    text-align: center;
+}
+    
+.container {
+    padding: 2rem ;
+    display: grid;
+    grid-template: repeat(2, 1fr) / repeat(3, 1fr);
+    gap: 2rem;
+    justify-items: center;
+    
+}
+
+.rules-content {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    width: 100%;
+    max-width: 20rem;
+    align-items: center;
+}
+
+#rules-icon {
+    background-color: var(--color-dust-grey);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    padding: 0.5rem;
+}
+
+
+
+.rules-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.tittle {
+    font-size: 2rem;
+}
+
+.rules-item h4 {
+    color: var(--color-charcoal-brown);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top:0.5rem;
+    margin-bottom: 0;
+}
+
+.rules-item p {
+    color: var(--color-charcoal-brown);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top:0;
+}
+
+.rules-item a {
+    color: var(--color-charcoal-brown);
+}
+
+/* Media queries para responsive */
+@media (max-width: 1200px) {
+    .container {
+        grid-template: repeat(3, 1fr) / repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .rules {
+        padding: 2rem 1rem;
+    }
+
+    .container {
+        grid-template: repeat(2, 1fr) / 1fr;
+        gap: 1.5rem;
+        padding: 1rem;
+    }
+
+    .tittle {
+        font-size: 1.5rem;
+    }
+
+    .rules-content {
+        max-width: 100%;
+    }
+
+    #rules-icon {
+        width: 5.5rem;
+        height: 5.5rem;
+    }
+
+    #rules-icon img {
+        max-width: 60%;
+    }
+
+    .rules-item h4 {
+        font-size: 1rem;
+    }
+
+    .rules-item p {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .rules {
+        padding: 1.5rem 0.5rem;
+    }
+
+    .container {
+        grid-template: 1fr / 1fr;
+        gap: 1rem;
+        padding: 0.5rem;
+    }
+
+    .tittle {
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+    }
+
+    #rules-icon {
+        width: 4.5rem;
+        height: 4.5rem;
+    }
+
+    #rules-icon img {
+        max-width: 70%;
+    }
+
+    .rules-item h4 {
+        font-size: 0.95rem;
+        margin-top: 0.3rem;
+    }
+
+    .rules-item p {
+        font-size: 0.75rem;
+        margin-top: 0;
+    }
+
+    .rules-item a {
+        font-size: 0.7rem;
+    }
+}
+
+</style>

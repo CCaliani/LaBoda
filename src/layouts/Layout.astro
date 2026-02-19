@@ -1,12 +1,16 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>Web de invitación de la boda de Marta y Carlos</title>
+				<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&display=swap');
+</style>
+
 	</head>
 	<body>
 		<slot />
@@ -14,10 +18,22 @@
 </html>
 
 <style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
+:root {
+  --color-dust-grey: #bcc1cf;
+  --color-silver: #a6a6a6;
+  --color-white: #f5ebeb;
+  --color-rich-cerulean: #7f8d96;
+  --color-charcoal-brown: #232420;
+  --color-blue: #808db1;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  font-family: 'Libre Bodoni', serif;
+  background-color: var(--color-white);
+  color: var(--color-charcoal-brown);
+}
 </style>

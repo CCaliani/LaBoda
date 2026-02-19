@@ -1,0 +1,115 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Marta from '../assets/Marta-niña.jpeg';
+import Carlos from '../assets/Carlos-niño.jpg';
+import Marta2 from '../assets/marta2.jpg';
+import Carlos2 from '../assets/carlos2.jpg';
+---
+<div class="aboutUs">
+  <div class="container">
+    <div class="photos">
+      <img src={Marta.src} alt="Foto de Marta de cuando era pequena." />
+      <img src={Marta2.src} alt="Foto de Marta de cuando era adulta." />
+    </div>
+    <div class="about">
+      <h2>Marta</h2>
+      <h3>La novia</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+  </div>
+
+  <div class="container2">
+    <div class="about">
+      <h2>Carlos</h2>
+      <h3>El novio</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div class="photos">
+      <img src={Carlos.src} alt="Foto de Carlos de cuando era pequeño." />
+      <img src={Carlos2.src} alt="Foto de carlos de jóven." />
+    </div>
+  </div>
+</div>
+
+<style>
+
+.aboutUs {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.container,
+.container2 {
+  display: flex;
+  flex-direction: row;
+  gap: 4rem;
+  align-items: center;
+  padding: 2rem;
+  width: min(1200px, 100%);
+}
+
+.container {
+  margin-bottom: 0;
+}
+
+.container2 {
+  margin-top: ;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  flex: 1;
+}
+
+
+.photos img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0;
+  flex: 1;
+}
+
+.about h2 {
+  font-size: 2em;
+  margin-bottom: 0;
+}
+
+.about h3 {
+  margin-top: 0;
+}
+
+.about p {
+  max-width: 400px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  .container,
+  .container2 {
+    flex-direction: column;
+  }
+
+  .photos {
+    width: 100%;
+  }
+
+  .about {
+    width: 100%;
+  }
+}
+</style>

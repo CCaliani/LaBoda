@@ -1,0 +1,98 @@
+---
+---
+
+<div class="navbar-container">
+    <button id="open-menu" aria-label="Menu">Abrir</button>
+    <ul id="navbar-list">
+        <button id="close-menu">X</button>
+        <li><a id="list-button" href="#">Inicio</a></li>
+        <li><a id="list-button" href="#nosotros">Nosotros</a></li>
+        <li><a id="list-button" href="#boda">La boda</a></li>
+        <li><a id="list-button" href="#timeline">Timeline</a></li>
+        <li><a id="list-button" href="#contacto">Contacto</a></li>
+    </ul>
+</div>
+
+<style>
+
+.navbar-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 254, 0.521);
+    max-width: fit-content;
+    margin: 0 auto;
+    padding: 1em;
+    border-radius: 3em;
+    position: relative;
+}
+
+
+#navbar-list {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 2em;
+    margin: 0;
+    padding: 1em 1em;
+}
+
+#list-button {
+    text-decoration: none;
+    color: var(--color-white);
+    font-size: 1em;
+    background-color: var(--color-silver);
+    padding: 0.5em 1em;
+    border-radius: 1.5em;
+}
+
+#close-menu,
+#open-menu {
+    display: none;
+    cursor: pointer;
+}
+
+/* Media queries para responsive */
+@media screen and (max-width: 650px) {
+    #open-menu {
+        border:none;
+     display:block;
+    text-decoration: none;
+    color: var(--color-white);
+    font-size: 1em;
+    background-color: var(--color-silver);
+    padding: 0.5em 1em;
+    border-radius: 1.5em;
+    }
+
+    #close-menu {
+     display:block;
+     border: 0;
+     background: none;
+     font-size: 1rem;
+     align-self: start;
+    }
+
+  .navbar-container {
+    position: absolute;
+    top:0;
+    right: 0;
+    background-color: transparent;
+   }
+
+    #navbar-list {
+        /* display: none; */
+        flex-direction: column;
+        position: absolute;
+        top: 0;
+        right: 0;
+        background-color: rgba(255, 255, 254, 0.521);
+        padding: 2em;
+        align-items: center;
+    }
+
+
+
+ 
+}
+</style>

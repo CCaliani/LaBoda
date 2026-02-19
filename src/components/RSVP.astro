@@ -1,0 +1,128 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+---
+
+<section class="RSVP" >
+
+    <div class="container">
+        <form action="https://formspree.io/f/mayvlgqk" method="POST" class="rsvp-form">
+                    <h1 class="tittle">Confirma tu asistencia</h1>
+            <input type="text" name="name" placeholder="Tu nombre" required>
+            <input type="email" name="_replyto" placeholder="Tu correo electrónico" required>
+            <select name="attendance" required>
+                <option value="" disabled selected>¿Asistirás?</option>
+                <option value="Sí">Sí, asistiré</option>
+                <option value="No">No podré asistir</option>
+            </select>
+            <textarea name="message" placeholder="¿Algún comentario?" rows="4"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+</section>
+
+<style>
+    .RSVP {
+        padding: 4rem 1rem;
+        text-align: center;
+        background-image: linear-gradient(to top, transparent 95%, var(--color-white) 100%), url(../assets/Convento.webp);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .tittle {
+        font-size: 2rem;
+        margin-top: 0;
+    }
+
+    .rsvp-form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        background-color: rgba(255, 255, 255, 0.7);
+        padding: 2rem;
+        border-radius: 8px;
+    }
+
+    .rsvp-form input, .rsvp-form select, .rsvp-form textarea {
+        padding: 0.5rem;
+        width: 250px;
+        border: 1px solid var(--color-charcoal-brown);
+        border-radius: 4px;
+    }
+
+    .rsvp-form button {
+        padding: 0.5rem 1.5rem;
+        background-color: var(--color-charcoal-brown);
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    /* Media queries para responsive */
+    @media (max-width: 768px) {
+        .RSVP {
+            padding: 2rem 1rem;
+        }
+
+        .tittle {
+            font-size: 1.5rem;
+        }
+
+        .rsvp-form {
+            padding: 1.5rem;
+            max-width: 90%;
+        }
+
+        .rsvp-form input, .rsvp-form select, .rsvp-form textarea {
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .rsvp-form button {
+            padding: 0.6rem 1.2rem;
+            font-size: 0.95rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .RSVP {
+            padding: 1.5rem 0.5rem;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .tittle {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .rsvp-form {
+            padding: 1rem;
+            gap: 0.8rem;
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+
+        .rsvp-form input, .rsvp-form select, .rsvp-form textarea {
+            width: 100%;
+            max-width: 100%;
+            padding: 0.6rem;
+            font-size: 1rem;
+        }
+
+        .rsvp-form textarea {
+            rows: 3;
+        }
+
+        .rsvp-form button {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            width: 100%;
+            max-width: 200px;
+        }
+    }
+
+</style>
